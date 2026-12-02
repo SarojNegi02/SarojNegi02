@@ -9,7 +9,7 @@ orchestration, backend APIs with FastAPI, and connecting LLMs to real business t
 
 ## Current Focus
 
-- Building and orchestrating AI agents on [IBM watsonx Orchestrate]
+- Building and orchestrating AI agents on IBM watsonx Orchestrate
 - Developing backend services and tool integrations with Python and FastAPI
 - Automating multi-step workflows with LLM-driven decision making
 
@@ -17,7 +17,7 @@ orchestration, backend APIs with FastAPI, and connecting LLMs to real business t
 
 | Area | Technologies |
 |---|---|
-| **AI & Automation** | AI agents, workflow orchestration, [IBM watsonx Orchestrate], LLM APIs |
+| **AI & Automation** | AI agents, workflow orchestration, IBM watsonx Orchestrate, LLM APIs |
 | **Backend** | Python, FastAPI, REST APIs |
 | **Languages** | Python, Java, JavaScript |
 | **Databases** | MySQL |
