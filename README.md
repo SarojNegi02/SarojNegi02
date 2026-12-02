@@ -25,19 +25,19 @@ orchestration, backend APIs with FastAPI, and connecting LLMs to real business t
 
 ## Selected Projects
 
-**[Student Management System](https://github.com/SarojNegi02/Student-Management-System-)**
-Full-stack application built with Java, Spring Boot, React and MySQL.
+**[Student Management System]-(https://github.com/SarojNegi02/Student-Management-System-)**
+--Full-stack application built with Java, Spring Boot, React and MySQL.
 
-**[CloudDrive](https://github.com/SarojNegi02/CloudDrive-Personal-File-Storage)**
-Personal file storage web app built with React and Firebase.
+**[CloudDrive]-(https://github.com/SarojNegi02/CloudDrive-Personal-File-Storage)**
+--Personal file storage web app built with React and Firebase.
 
 **AI agent and automation projects** are in progress and will be added here soon.
 
 ## Currently Learning
 
 - Advanced agent design and tool calling
-- AI models knowledge
-- Working more on improving coding skills 
+- LLM tool calling and agent design
+- Building REST APIs with FastAPI
 - Machine learning fundamentals
 
 ## Connect
