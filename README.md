@@ -42,4 +42,4 @@ orchestration, backend APIs with FastAPI, and connecting LLMs to real business t
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/saroj-negi-000332286/)
+[LinkedIn](https://www.linkedin.com/in/saroj-negi/)
